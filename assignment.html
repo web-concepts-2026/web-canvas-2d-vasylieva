@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <meta charset="UTF-8">
+        <title>Drawing application</title>
+        <link rel="stylesheet" href="assignment.css">
+    </head>
+    <body>
+        <div class="app">
+            <div class="toolbar">
+                <button id="draw">D</button>
+                <button id="erase">E</button>
+                <button id="undo">↺</button>
+                <button id="clean">C</button>
+                <button id="stamp">❄</button>
+            </div>
+            <div class="main">
+                <div class="settings">
+                    <div class="size">
+                        <input type="range" id="brush_size" min="1" max="50" value="5">
+                    </div>
+                    <div class="color">
+                        <input type="color" id="color_picker" value="#000000">
+                    </div>
+                </div>
+                <div class="workspace">
+                    <canvas id="canvas" width="1100" height="650"></canvas>
+                </div>
+            </div>
+        </div>
+        <script src="assignment.js"></script>
+    </body>
+</html>

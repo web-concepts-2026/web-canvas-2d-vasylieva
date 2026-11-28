@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e4ebf9;
+}
+
+.app {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+
+.toolbar {
+    display: flex;
+    flex-direction: column;
+    width: 70px;
+    padding: 10px;
+    border: 2px solid #9aafd4;
+    margin: 10px;
+}
+
+.toolbar button {
+    margin-bottom: 15px;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #526b96;
+    color: #526b96;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 15px;
+    
+}
+
+.settings {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.size {
+    margin-left: 30px;
+    display: flex;
+}
+
+.size input {
+    width: 300px;
+    accent-color: #526b96;
+}
+
+.color {
+    margin-right: 30px;
+    display: flex;
+}
+
+.color input {
+    width: 300px;
+    height: 30px;
+    border: 2px solid #9aafd4;
+}
+
+.workspace {
+    margin: auto;
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+}
+
+canvas {
+    display: block;
+    border: 2px solid #9aafd4;
+    background-color: white;
+}
